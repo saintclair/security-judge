@@ -1,5 +1,11 @@
+# --- Core Dependencies ---
+# Pydantic V2 for strict data validation and high-performance settings management
 annotated-types==0.7.0
 pydantic==2.13.3
 pydantic-core==2.46.3
 typing-extensions==4.15.0
 typing-inspection==0.4.2
+
+# --- Optional/Dev Dependencies (for local testing) ---
+# Uncomment if you plan to use environment variables via .env file
+# python-dotenv>=1.0.0

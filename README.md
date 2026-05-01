@@ -25,6 +25,14 @@ Built with **Python 3.14** and **Pydantic V2** for strict typing and performance
 ```bash
 # Clone the repository
 git clone [https://github.com/saintclair/security-judge.git](https://github.com/saintclair/security-judge.git)
+cd security-judge
+
+# Install uv (if there isn't)
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# Create a virtual environment
+uv venv env --python=3.14
+source env/bin/activate
 
 # Install dependencies
-pip install pydantic
+uv pip install -r requirements.txt
